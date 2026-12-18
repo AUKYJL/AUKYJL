@@ -71,9 +71,9 @@
 ```text
 2026-12-17  COMMIT  devops-gitops-exam  bd468e9  feat: release version 1.2.0-kharkov
 2026-12-17  COMMIT  devops-gitops-exam  c94eb45  feat: deploy exam application
+2026-12-17  CREATE  devops-gitops-exam           branch main
 2026-12-17  COMMIT  devops-gitops-exam  77f3a9f  Initial commit
 2026-12-17  COMMIT  devops-gitops       50263ab  Revert "test: introduce invalid nginx image"
-2026-12-17  COMMIT  devops-gitops       5213009  test: introduce invalid nginx image
 ```
 <!-- MAGAZINE:END ACTIVITY -->
 
